@@ -1,18 +1,18 @@
 {
-    "version": "12.4.2",
+    "version": "12.4.3",
     "description": "A command-line program that does structural, content-preserving transformations on PDF files.",
     "homepage": "https://github.com/qpdf/qpdf",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/qpdf/qpdf/releases/download/v12.4.2/qpdf-12.4.2-mingw64.zip",
-            "hash": "773d2fa0c7d161e2271430734338e560a07b25d0edf11ceee8e53de435012766",
-            "extract_dir": "qpdf-12.4.2-mingw64"
+            "url": "https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-mingw64.zip",
+            "hash": "a57bcfb65b55586401a53a70a723c5ab831cbfcd88333ed230e401ba10b885fb",
+            "extract_dir": "qpdf-12.4.3-mingw64"
         },
         "32bit": {
-            "url": "https://github.com/qpdf/qpdf/releases/download/v12.4.2/qpdf-12.4.2-mingw32.zip",
-            "hash": "6af53218eec293debb21e8036a95dfda0d690eef09f2f9023a22db0e3ad061fa",
-            "extract_dir": "qpdf-12.4.2-mingw32"
+            "url": "https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3-mingw32.zip",
+            "hash": "8b3c799fc7777c3d229513bbf0fa0b5a8d7b01fa3562e2cf31f37bdc0e6f0861",
+            "extract_dir": "qpdf-12.4.3-mingw32"
         }
     },
     "bin": [
