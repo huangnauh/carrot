@@ -1,12 +1,12 @@
 {
-    "version": "2.6.6",
+    "version": "2.6.7",
     "description": "AI coding agent, built for the terminal.",
     "homepage": "https://opencode.ai/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.6/opencode-windows-x64.zip",
-            "hash": "27c459b7507a9d1c9177130113ddfc030dd2002a6377492a619eb0d8719bed02"
+            "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-windows-x64.zip",
+            "hash": "f0714eb89b2dc8390b75f1a739f7ac6bd1a873b046db6673672dd9d8d939f1c2"
         }
     },
     "bin": "opencode.exe",
